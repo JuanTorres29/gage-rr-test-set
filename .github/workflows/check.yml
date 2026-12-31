@@ -1,0 +1,26 @@
+name: check
+
+# Runs the reference again with the current R and SixSigma, and stops if a number moves.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 14 3 * *"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - run: Rscript -e 'install.packages("SixSigma")'
+      - run: Rscript -e 'cat(R.version.string, "SixSigma", as.character(packageVersion("SixSigma")), "\n")'
+      - run: Rscript reference.R data > new.csv
+      - run: Rscript check.R new.csv
+      - run: python3 to_json.py && git diff --exit-code expected.json

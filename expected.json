@@ -1,0 +1,359 @@
+{
+  "1-aiag.csv": {
+    "interaction_p": 0.974106,
+    "interaction": "leaves",
+    "distinct_categories": 4,
+    "components": {
+      "Total Gage R&R": {
+        "variance": 0.091428537512,
+        "contribution_pct": 7.762158675209,
+        "std_dev": 0.302371522323,
+        "study_variation": 1.814229133937,
+        "study_variation_pct": 27.860650881142
+      },
+      "Repeatability": {
+        "variance": 0.039973276353,
+        "contribution_pct": 3.393676878861,
+        "std_dev": 0.199933179721,
+        "study_variation": 1.199599078325,
+        "study_variation_pct": 18.421934965852
+      },
+      "Reproducibility": {
+        "variance": 0.051455261159,
+        "contribution_pct": 4.368481796348,
+        "std_dev": 0.226837521496,
+        "study_variation": 1.361025128978,
+        "study_variation_pct": 20.900913368434
+      },
+      "Operator": {
+        "variance": 0.051455261159,
+        "contribution_pct": 4.368481796348,
+        "std_dev": 0.226837521496,
+        "study_variation": 1.361025128978,
+        "study_variation_pct": 20.900913368434
+      },
+      "Part-To-Part": {
+        "variance": 1.086446604411,
+        "contribution_pct": 92.237841324791,
+        "std_dev": 1.042327493838,
+        "study_variation": 6.253964963028,
+        "study_variation_pct": 96.040533799428
+      },
+      "Total Variation": {
+        "variance": 1.177875141923,
+        "contribution_pct": 100.0,
+        "std_dev": 1.085299563219,
+        "study_variation": 6.511797379312,
+        "study_variation_pct": 100.0
+      }
+    }
+  },
+  "2-montgomery.csv": {
+    "interaction_p": 0.861434,
+    "interaction": "leaves",
+    "distinct_categories": 4,
+    "components": {
+      "Total Gage R&R": {
+        "variance": 0.893792517007,
+        "contribution_pct": 8.019626921441,
+        "std_dev": 0.945406006437,
+        "study_variation": 5.672436038621,
+        "study_variation_pct": 28.318945816258
+      },
+      "Repeatability": {
+        "variance": 0.883163265306,
+        "contribution_pct": 7.924255085728,
+        "std_dev": 0.939767665599,
+        "study_variation": 5.638605993596,
+        "study_variation_pct": 28.150053438188
+      },
+      "Reproducibility": {
+        "variance": 0.010629251701,
+        "contribution_pct": 0.095371835713,
+        "std_dev": 0.103098262355,
+        "study_variation": 0.618589574132,
+        "study_variation_pct": 3.088233082413
+      },
+      "Operator": {
+        "variance": 0.010629251701,
+        "contribution_pct": 0.095371835713,
+        "std_dev": 0.103098262355,
+        "study_variation": 0.618589574132,
+        "study_variation_pct": 3.088233082413
+      },
+      "Part-To-Part": {
+        "variance": 10.25127103473,
+        "contribution_pct": 91.980373078559,
+        "std_dev": 3.201760614838,
+        "study_variation": 19.21056368903,
+        "study_variation_pct": 95.906398680463
+      },
+      "Total Variation": {
+        "variance": 11.145063551736,
+        "contribution_pct": 100.0,
+        "std_dev": 3.338422314767,
+        "study_variation": 20.030533888604,
+        "study_variation_pct": 100.0
+      }
+    }
+  },
+  "3-interaction-p-0.10.csv": {
+    "interaction_p": 0.101665,
+    "interaction": "leaves",
+    "distinct_categories": 4,
+    "components": {
+      "Total Gage R&R": {
+        "variance": 0.102970702754,
+        "contribution_pct": 8.673953330729,
+        "std_dev": 0.32089048405,
+        "study_variation": 1.925342904302,
+        "study_variation_pct": 29.451576071118
+      },
+      "Repeatability": {
+        "variance": 0.051913447293,
+        "contribution_pct": 4.373038223661,
+        "std_dev": 0.22784522662,
+        "study_variation": 1.367071359719,
+        "study_variation_pct": 20.911810595118
+      },
+      "Reproducibility": {
+        "variance": 0.051057255461,
+        "contribution_pct": 4.300915107068,
+        "std_dev": 0.225958525975,
+        "study_variation": 1.355751155847,
+        "study_variation_pct": 20.73864775502
+      },
+      "Operator": {
+        "variance": 0.051057255461,
+        "contribution_pct": 4.300915107068,
+        "std_dev": 0.225958525975,
+        "study_variation": 1.355751155847,
+        "study_variation_pct": 20.73864775502
+      },
+      "Part-To-Part": {
+        "variance": 1.084154692413,
+        "contribution_pct": 91.326046669271,
+        "std_dev": 1.041227493112,
+        "study_variation": 6.247364958675,
+        "study_variation_pct": 95.564662228918
+      },
+      "Total Variation": {
+        "variance": 1.187125395167,
+        "contribution_pct": 100.0,
+        "std_dev": 1.089552841843,
+        "study_variation": 6.537317051055,
+        "study_variation_pct": 100.0
+      }
+    }
+  },
+  "4-interaction-p-0.03.csv": {
+    "interaction_p": 0.029282,
+    "interaction": "stays",
+    "distinct_categories": 4,
+    "components": {
+      "Total Gage R&R": {
+        "variance": 0.109868888889,
+        "contribution_pct": 9.232463908925,
+        "std_dev": 0.331464762665,
+        "study_variation": 1.988788575993,
+        "study_variation_pct": 30.384969818852
+      },
+      "Repeatability": {
+        "variance": 0.045982222222,
+        "contribution_pct": 3.863961958769,
+        "std_dev": 0.214434657232,
+        "study_variation": 1.286607943392,
+        "study_variation_pct": 19.656963037989
+      },
+      "Reproducibility": {
+        "variance": 0.063886666667,
+        "contribution_pct": 5.368501950157,
+        "std_dev": 0.252758118894,
+        "study_variation": 1.516548713362,
+        "study_variation_pct": 23.170027945941
+      },
+      "Operator": {
+        "variance": 0.049508600823,
+        "contribution_pct": 4.160289367652,
+        "std_dev": 0.222505282686,
+        "study_variation": 1.335031696114,
+        "study_variation_pct": 20.396787412855
+      },
+      "Part by operator": {
+        "variance": 0.014378065844,
+        "contribution_pct": 1.208212582505,
+        "std_dev": 0.119908572853,
+        "study_variation": 0.719451437117,
+        "study_variation_pct": 10.991872372371
+      },
+      "Part-To-Part": {
+        "variance": 1.080158930041,
+        "contribution_pct": 90.767536091075,
+        "std_dev": 1.03930694698,
+        "study_variation": 6.235841681881,
+        "study_variation_pct": 95.271998032515
+      },
+      "Total Variation": {
+        "variance": 1.19002781893,
+        "contribution_pct": 100.0,
+        "std_dev": 1.090883962175,
+        "study_variation": 6.545303773048,
+        "study_variation_pct": 100.0
+      }
+    }
+  },
+  "5-operators-with-the-same-average.csv": {
+    "interaction_p": 0.974106,
+    "interaction": "leaves",
+    "distinct_categories": 7,
+    "components": {
+      "Total Gage R&R": {
+        "variance": 0.039973276353,
+        "contribution_pct": 3.548701246836,
+        "std_dev": 0.199933179721,
+        "study_variation": 1.199599078325,
+        "study_variation_pct": 18.837996833092
+      },
+      "Repeatability": {
+        "variance": 0.039973276353,
+        "contribution_pct": 3.548701246836,
+        "std_dev": 0.199933179721,
+        "study_variation": 1.199599078325,
+        "study_variation_pct": 18.837996833092
+      },
+      "Reproducibility": {
+        "variance": 0.0,
+        "contribution_pct": 0.0,
+        "std_dev": 0.0,
+        "study_variation": 0.0,
+        "study_variation_pct": 0.0
+      },
+      "Operator": {
+        "variance": 0.0,
+        "contribution_pct": 0.0,
+        "std_dev": 0.0,
+        "study_variation": 0.0,
+        "study_variation_pct": 0.0
+      },
+      "Part-To-Part": {
+        "variance": 1.086446604411,
+        "contribution_pct": 96.451298753164,
+        "std_dev": 1.042327493838,
+        "study_variation": 6.253964963028,
+        "study_variation_pct": 98.209622111667
+      },
+      "Total Variation": {
+        "variance": 1.126419880764,
+        "contribution_pct": 100.0,
+        "std_dev": 1.061329298928,
+        "study_variation": 6.367975793571,
+        "study_variation_pct": 100.0
+      }
+    }
+  },
+  "6-same-average-and-interaction.csv": {
+    "interaction_p": 0.029282,
+    "interaction": "stays",
+    "distinct_categories": 5,
+    "components": {
+      "Total Gage R&R": {
+        "variance": 0.060360288066,
+        "contribution_pct": 5.292351685755,
+        "std_dev": 0.24568330848,
+        "study_variation": 1.474099850882,
+        "study_variation_pct": 23.005111792284
+      },
+      "Repeatability": {
+        "variance": 0.045982222222,
+        "contribution_pct": 4.031692012919,
+        "std_dev": 0.214434657232,
+        "study_variation": 1.286607943392,
+        "study_variation_pct": 20.079073715983
+      },
+      "Reproducibility": {
+        "variance": 0.014378065844,
+        "contribution_pct": 1.260659672836,
+        "std_dev": 0.119908572853,
+        "study_variation": 0.719451437117,
+        "study_variation_pct": 11.227910192178
+      },
+      "Operator": {
+        "variance": 0.0,
+        "contribution_pct": 0.0,
+        "std_dev": 0.0,
+        "study_variation": 0.0,
+        "study_variation_pct": 0.0
+      },
+      "Part by operator": {
+        "variance": 0.014378065844,
+        "contribution_pct": 1.260659672836,
+        "std_dev": 0.119908572853,
+        "study_variation": 0.719451437117,
+        "study_variation_pct": 11.227910192178
+      },
+      "Part-To-Part": {
+        "variance": 1.080158930041,
+        "contribution_pct": 94.707648314245,
+        "std_dev": 1.03930694698,
+        "study_variation": 6.235841681881,
+        "study_variation_pct": 97.317854638419
+      },
+      "Total Variation": {
+        "variance": 1.140519218107,
+        "contribution_pct": 100.0,
+        "std_dev": 1.06795094368,
+        "study_variation": 6.40770566208,
+        "study_variation_pct": 100.0
+      }
+    }
+  },
+  "7-parts-nearly-alike.csv": {
+    "interaction_p": 0.974106,
+    "interaction": "leaves",
+    "distinct_categories": 1,
+    "components": {
+      "Total Gage R&R": {
+        "variance": 0.091428537512,
+        "contribution_pct": 100.0,
+        "std_dev": 0.302371522323,
+        "study_variation": 1.814229133937,
+        "study_variation_pct": 100.0
+      },
+      "Repeatability": {
+        "variance": 0.039973276353,
+        "contribution_pct": 43.72078723023,
+        "std_dev": 0.199933179721,
+        "study_variation": 1.199599078325,
+        "study_variation_pct": 66.121696310841
+      },
+      "Reproducibility": {
+        "variance": 0.051455261159,
+        "contribution_pct": 56.27921276977,
+        "std_dev": 0.226837521496,
+        "study_variation": 1.361025128978,
+        "study_variation_pct": 75.019472651952
+      },
+      "Operator": {
+        "variance": 0.051455261159,
+        "contribution_pct": 56.27921276977,
+        "std_dev": 0.226837521496,
+        "study_variation": 1.361025128978,
+        "study_variation_pct": 75.019472651952
+      },
+      "Part-To-Part": {
+        "variance": 0.0,
+        "contribution_pct": 0.0,
+        "std_dev": 0.0,
+        "study_variation": 0.0,
+        "study_variation_pct": 0.0
+      },
+      "Total Variation": {
+        "variance": 0.091428537512,
+        "contribution_pct": 100.0,
+        "std_dev": 0.302371522323,
+        "study_variation": 1.814229133937,
+        "study_variation_pct": 100.0
+      }
+    }
+  }
+}

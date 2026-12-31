@@ -1,0 +1,45 @@
+table,row,column,printed
+Two-way ANOVA without interaction,Part,DF,9
+Two-way ANOVA without interaction,Part,SS,88.3619
+Two-way ANOVA without interaction,Part,MS,9.81799
+Two-way ANOVA without interaction,Part,F,245.614
+Two-way ANOVA without interaction,Operator,DF,2
+Two-way ANOVA without interaction,Operator,SS,3.1673
+Two-way ANOVA without interaction,Operator,MS,1.58363
+Two-way ANOVA without interaction,Operator,F,39.617
+Two-way ANOVA without interaction,Repeatability,DF,78
+Two-way ANOVA without interaction,Repeatability,SS,3.1179
+Two-way ANOVA without interaction,Repeatability,MS,0.03997
+Two-way ANOVA without interaction,Total,DF,89
+Two-way ANOVA without interaction,Total,SS,94.6471
+Variance components,Total Gage R&R,Variance,0.09143
+Variance components,Total Gage R&R,% Contribution,7.76
+Variance components,Total Gage R&R,StdDev,0.30237
+Variance components,Total Gage R&R,Study Variation,1.81423
+Variance components,Total Gage R&R,% Study Variation,27.86
+Variance components,Repeatability,Variance,0.03997
+Variance components,Repeatability,% Contribution,3.39
+Variance components,Repeatability,StdDev,0.19993
+Variance components,Repeatability,Study Variation,1.19960
+Variance components,Repeatability,% Study Variation,18.42
+Variance components,Reproducibility,Variance,0.05146
+Variance components,Reproducibility,% Contribution,4.37
+Variance components,Reproducibility,StdDev,0.22684
+Variance components,Reproducibility,Study Variation,1.36103
+Variance components,Reproducibility,% Study Variation,20.90
+Variance components,Operator,Variance,0.05146
+Variance components,Operator,% Contribution,4.37
+Variance components,Operator,StdDev,0.22684
+Variance components,Operator,Study Variation,1.36103
+Variance components,Operator,% Study Variation,20.90
+Variance components,Part-To-Part,Variance,1.08645
+Variance components,Part-To-Part,% Contribution,92.24
+Variance components,Part-To-Part,StdDev,1.04233
+Variance components,Part-To-Part,Study Variation,6.25396
+Variance components,Part-To-Part,% Study Variation,96.04
+Variance components,Total Variation,Variance,1.17788
+Variance components,Total Variation,% Contribution,100.00
+Variance components,Total Variation,StdDev,1.08530
+Variance components,Total Variation,Study Variation,6.51180
+Variance components,Total Variation,% Study Variation,100.00
+Summary,,Number of Distinct Categories,4
